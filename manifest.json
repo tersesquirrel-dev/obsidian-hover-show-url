@@ -1,0 +1,9 @@
+{
+	"id": "hover-show-url",
+	"name": "Hover Show URL",
+	"version": "0.1.0",
+	"minAppVersion": "1.6.6",
+	"description": "Shows the URL of a hovered external link in the bottom-left corner of the pane, like a browser status bar.",
+	"author": "Damon Achey",
+	"isDesktopOnly": false
+}
